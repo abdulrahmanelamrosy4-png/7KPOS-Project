@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run 7KPOS",
+			"type": "shell",
+			"command": "Set-Location 'C:\\Users\\user\\OneDrive\\Desktop\\software development\\7KPOS\\7KPOS'; javac *.java; if ($LASTEXITCODE -eq 0) { java Main }",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
